@@ -1,44 +1,41 @@
-
 <h1 align="center">Hi 👋, I'm Madiha</h1>
 
-<h3 align="center">
-  Artificial Intelligence Student | Aspiring AI Engineer
-</h3>
+<h3 align="center">AI Student | Computer Science Enthusiast</h3>
 
 <p align="center">
-  Passionate about technology, programming, and Artificial Intelligence.
-  <br>
-  Always learning, building, and exploring new ideas.
+  Passionate about programming, problem-solving, and Artificial Intelligence.
 </p>
 
 ---
 
 ### 👩‍💻 About Me
 
-- 🎓 Artificial Intelligence Student.
-- 💻 Currently improving my programming skills.
-- 🌱 Learning and exploring Artificial Intelligence.
-- 🎯 My goal is to become an AI Engineer.
-- 🚀 I love learning new technologies and building projects.
+- 🎓 I'm an Artificial Intelligence student.
+- 💻 I have learned C++ fundamentals.
+- 🐍 Currently learning Python.
+- 🧩 Practicing problem-solving through programming challenges.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🌱 Always learning and improving my skills.
 
 ---
 
-### 🛠️ Languages and Tools
+### 🛠️ Languages & Tools
 
-- C++
-- Git & GitHub
-- Python (Coming Soon!)
-
----
-
-### 📫 Let's Connect
-
-- LinkedIn: YOUR_LINKEDIN_URL
-- Email: YOUR_EMAIL
-- Portfolio: YOUR_PORTFOLIO_URL
-
----
-
-<p align="center">
-  <i>Keep Learning. Keep Building. Keep Growing. 🚀</i>
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,git,github,vscode" />
 </p>
+
+---
+
+### 🎯 My Goals
+
+- Improve my problem-solving skills.
+- Build real-world programming projects.
+- Learn Artificial Intelligence and Machine Learning.
+- Become a skilled AI professional.
+
+---
+
+<h3 align="center">
+  Keep Learning. Keep Building. Keep Growing. 🚀
+</h3>
